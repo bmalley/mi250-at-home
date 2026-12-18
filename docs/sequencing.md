@@ -20,6 +20,10 @@
 
 A stalled die needs a rail cycle and a fresh host boot.
 
+![The controller's panel: LEDs for 54 V up (red), 3.3 V up (orange) and PERST# (pink), and the 3.3 V and PERST# switches](img/09-control-box-leds.jpg)
+
+![First power-up, July 2026: the module's blue LEDs and the baseboard's green LED lit, a USB fan on the empty sites](img/03-first-power-on-leds.jpg)
+
 ## Power-down
 
 1. The workload stops and its GPU memory finishes freeing. Unbinding 2 s after killing a large job

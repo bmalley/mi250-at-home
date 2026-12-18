@@ -41,6 +41,8 @@
 | Simply Frozen Wood Fired Pepperoni & Spicy Honey Pizza box | Cut to shape for the duct. Flammable. |
 | Eggo Minis Cinnamon Toast waffle box | Duct over the module. Flammable. |
 
+![The Delta fan zip-tied to the box, blowing into the pizza-box duct](img/05-box-front-fan-duct.jpg)
+
 ## Tools that mattered
 
 | Part | Used for |

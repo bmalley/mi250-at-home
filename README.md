@@ -15,6 +15,8 @@ off-the-shelf MCIO cables. I used Claude, Kimi and DeepSeek a lot along the way.
 
 An OAM (OCP Accelerator Module) is a GPU on a mezzanine card instead of a PCIe card.
 
+![The bench: the rack-server host on the desk, the baseboard in a pine box on top of it, bench supplies on the shelf](docs/img/01-bench-overall.jpg)
+
 Work in progress. Reference notes are below.
 
 - [Parts list](docs/parts.md)
@@ -23,6 +25,8 @@ Work in progress. Reference notes are below.
 - [Sequencing](docs/sequencing.md): power-up and power-down
 - [Topology ID](docs/topology-id.md)
 - [Results](docs/results.md)
+
+![The box from behind: the module's heatsink, and the MCIO cables dropping into the host's riser cages](docs/img/02-box-rear-cables-into-risers.jpg)
 
 ## What works today
 

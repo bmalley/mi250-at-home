@@ -54,3 +54,5 @@ host link, `00010` isn't in its table, and `00000` is reserved for the module ve
 
 GPU0 is set to `00010`: R1053 removed, and a 1 kΩ axial resistor across R1050's pads under
 Kapton (ugly, but I don't have decent surface-mount tools). Every boot reads back TID 2.
+
+![The 1 kΩ axial resistor on enamel leads, under Kapton on the stiffener](img/06-strap-resistor-mod.jpg)

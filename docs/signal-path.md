@@ -55,12 +55,16 @@ The cards are JiaWen PCIe x16 → dual MCIO-8i ([parts list](parts.md)). **OOG**
 GPU0_R) has R17 lifted: the 33 Ω between the card's PERST# gate and port ① B11. Its
 gate-side pad is where the host's PERST# gets read ([below](#whats-actually-wired-on-this-bench)).
 
+![OOG with its fly leads out over the bracket and both MCIO ports cabled](img/07-host-card-fly-leads.jpg)
+
 ## The MCIO connector
 
 The baseboard end is an MCIO-124 (SFF-TA-1016): a 37-position port and a 25-position port in
 one housing, with a divider wall and an off-centre key slot between them. "Port 1" and
 "Port 2" are SFF-TA-1016's names. Port 1 feeds head P2 and Port 2 feeds head P3: the numbers
 don't line up.
+
+![Both cable trunks mated at the GPU0 corner of the baseboard](img/08-mcio-trunks-mated.jpg)
 
 | | Positions per face | Long (ground) contacts at | Sideband positions (M-XIO) | Lane pairs per face |
 |---|---|---|---|---|

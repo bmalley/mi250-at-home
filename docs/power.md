@@ -77,6 +77,8 @@ baseboard header's latch on top, row A (my name; the silk has none) is the top r
 
 Copy this at your own discretion. I make no claims about its safety.
 
+![The supply mated to the harness plank: bus bars, DIN-rail breaker, enable switch board (BOOPER), earth run](img/04-power-harness-plank.jpg)
+
 ```
 wall ── PSU (Dell MPS1000, 54.9 V) ── its cut output cord ─┬─ 4 × +54 V ──► [+54V-IN bar]
               ▲ enable: B6 to return, via switch + relay    ├─ 4 × return ──► [RTN bar]
