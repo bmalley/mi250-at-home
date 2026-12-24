@@ -121,6 +121,12 @@ is the same part and carries GCD-P fine in service, but hasn't been buzzed pin b
 lanes and spot-checked interior lanes map straight through, and both links train x16.
 Landings are at GPU0 unless noted; POLLUX covers GPU0_R's A-face pads.
 
+The GPU3 site is empty, so its connectors show what POLLUX hides at GPU0. Band 2 on the `_R`
+connector's A face is the site's 3.3 V. Band 1 on the B face carries REFCLK±. The host-TX
+lanes pass through AC caps on the B face.
+
+![GPU3's two MCIO receptacles, marked up: J5012 (GPU3_R) and J5011 (GPU3_P)](img/10-gpu3-mcio-pair-marked-up.jpg)
+
 | Card position | M-XIO signal | Cable | Baseboard landing |
 |---|---|---|---|
 | M1-B8, M1-B9 | SMBus SCL, SDA | carried | the baseboard's FRU EEPROM, nothing on the module; J1012-A8/A9 by the flip (pads under POLLUX, not probed) |
